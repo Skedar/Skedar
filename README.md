@@ -3,7 +3,7 @@
 <h5 align="center">> Hello World!</h5> <br><br>
  <p align="center">
  <samp>
- QA Engineer focado em games com CTFL e CT-GaMe. <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido.
+ QA Automation Engineer | Playwright • TypeScript • API Testing • CI/CD | CTFL <br>Vivo caçando bugs, polindo experiências e garantindo que cada frame faça sentido.
  </samp>
  </p>
 <p align="center">
