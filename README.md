@@ -191,7 +191,9 @@ Mais em [skedarcorp.com](https://skedarcorp.com/)
 
 ### 🚀 GitHub Releases
 <!-- releases starts -->
-*Nenhuma release publicada ainda.*
+[omarchy-system-monitor-plugin v2.0.4](https://github.com/Skedar/omarchy-system-monitor-plugin/releases/tag/v2.0.4) - 2026-12-29
+
+[hermes-cortex — v0.2.0 — Unified Hermes Webapp & Desktop Plugin](https://github.com/Skedar/hermes-cortex/releases/tag/v0.2.0) - 2026-12-29
 <!-- releases ends -->
 
 Mais em [GitHub](https://github.com/Skedar?tab=repositories)
